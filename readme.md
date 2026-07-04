@@ -25,8 +25,8 @@ The project was developed and simulated using the **Wokwi Simulator** and demons
 # Project Screenshot
 
 ![Project Screenshot](screenshot1.png)
-![Project Screenshot](screenshot2.png)
-![Project Screenshot](screenshot3.png)
+![Project Screenshot](screenshot2.jpeg)
+![Project Screenshot](screenshot3.jpeg)
 
 ---
 
